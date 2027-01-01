@@ -1,17 +1,17 @@
 {
-  "serverTime": "2026-12-31T02:56:15.879Z",
+  "serverTime": "2027-01-01T03:01:40.219Z",
   "results": [
     {
       "ok": true,
       "data": {
         "symbol": "QLD",
-        "price": 75.22,
-        "asOf": "2026-12-30T14:30:00.000Z",
-        "updatedAt": "2026-12-31T02:56:15.790Z",
-        "sma200": 84.34,
-        "gap": -10.81,
+        "price": 73.58,
+        "asOf": "2026-12-31T14:30:00.000Z",
+        "updatedAt": "2027-01-01T03:01:40.102Z",
+        "sma200": 84.37,
+        "gap": -12.79,
         "rsi14": 47.16,
-        "rsi14Provisional": 45.18,
+        "rsi14Provisional": 44.01,
         "signal": {
           "level": 1,
           "by": [
@@ -30,8 +30,8 @@
           "level": 2,
           "rsiThreshold": 42,
           "gapThreshold": -18,
-          "priceAtCurrentSma": 69.16,
-          "priceChangePct": -8.06
+          "priceAtCurrentSma": 69.18,
+          "priceChangePct": -5.98
         },
         "rules": {
           "rsi": [
@@ -49,10 +49,6 @@
         "weeklyRsiProvisional": true,
         "priceIsIntraday": true,
         "history": [
-          {
-            "date": "2026-01-16",
-            "close": 71.75
-          },
           {
             "date": "2026-01-20",
             "close": 68.73
@@ -1008,6 +1004,10 @@
           {
             "date": "2026-12-30",
             "close": 75.22
+          },
+          {
+            "date": "2026-12-31",
+            "close": 73.58
           }
         ],
         "note": "괴리율과 종가는 최신 제공 데이터 기준이며, 주봉 RSI는 완료된 주봉만 사용. 데이터 제공사 지연 가능."
@@ -1017,13 +1017,13 @@
       "ok": true,
       "data": {
         "symbol": "TQQQ",
-        "price": 51.82,
-        "asOf": "2026-12-30T14:30:00.000Z",
-        "updatedAt": "2026-12-31T02:56:15.720Z",
-        "sma200": 65.71,
-        "gap": -21.14,
+        "price": 50.05,
+        "asOf": "2026-12-31T14:30:00.000Z",
+        "updatedAt": "2027-01-01T03:01:40.055Z",
+        "sma200": 65.72,
+        "gap": -23.84,
         "rsi14": 44.97,
-        "rsi14Provisional": 43.19,
+        "rsi14Provisional": 42.08,
         "signal": {
           "level": 1,
           "by": [
@@ -1033,6 +1033,7 @@
         "provisionalSignal": {
           "level": 1,
           "by": [
+            "RSI 1차",
             "괴리율 1차"
           ]
         },
@@ -1040,8 +1041,8 @@
           "level": 2,
           "rsiThreshold": 36,
           "gapThreshold": -32,
-          "priceAtCurrentSma": 44.68,
-          "priceChangePct": -13.77
+          "priceAtCurrentSma": 44.69,
+          "priceChangePct": -10.71
         },
         "rules": {
           "rsi": [
@@ -1059,10 +1060,6 @@
         "weeklyRsiProvisional": true,
         "priceIsIntraday": true,
         "history": [
-          {
-            "date": "2026-01-16",
-            "close": 54.14
-          },
           {
             "date": "2026-01-20",
             "close": 50.73
@@ -2018,6 +2015,10 @@
           {
             "date": "2026-12-30",
             "close": 51.82
+          },
+          {
+            "date": "2026-12-31",
+            "close": 50.05
           }
         ],
         "note": "괴리율과 종가는 최신 제공 데이터 기준이며, 주봉 RSI는 완료된 주봉만 사용. 데이터 제공사 지연 가능."
@@ -2029,17 +2030,13 @@
       "ok": true,
       "key": "NDX",
       "data": {
-        "price": 27555.18,
-        "date": "2026-12-30",
-        "sma200": 28347.01,
+        "price": 27264.36,
+        "date": "2026-12-31",
+        "sma200": 28359.43,
         "high52": 31224.47,
-        "drawdown": -11.75,
+        "drawdown": -12.68,
         "trend": "below",
         "history": [
-          {
-            "date": "2026-01-16",
-            "close": 25529.26
-          },
           {
             "date": "2026-01-20",
             "close": 24987.57
@@ -2995,6 +2992,10 @@
           {
             "date": "2026-12-30",
             "close": 27555.18
+          },
+          {
+            "date": "2026-12-31",
+            "close": 27264.36
           }
         ]
       }
@@ -3003,17 +3004,13 @@
       "ok": true,
       "key": "VIX",
       "data": {
-        "price": 16.82,
-        "date": "2026-12-30",
+        "price": 17.69,
+        "date": "2026-12-31",
         "sma200": null,
         "high52": null,
         "drawdown": null,
         "trend": null,
         "history": [
-          {
-            "date": "2026-01-22",
-            "close": 15.64
-          },
           {
             "date": "2026-01-23",
             "close": 16.09
@@ -3969,6 +3966,10 @@
           {
             "date": "2026-12-30",
             "close": 16.82
+          },
+          {
+            "date": "2026-12-31",
+            "close": 17.69
           }
         ]
       }
